@@ -1,0 +1,32 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base page styles for modern clean aesthetic */
+html, body, #__next {
+  height: 100%;
+}
+body {
+  @apply bg-gray-50 text-gray-800 antialiased;
+}
+
+/* Utility classes used in the single-page layout */
+.container-responsive {
+  @apply max-w-6xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+.card {
+  @apply bg-white shadow-sm rounded-xl border border-gray-100;
+}
+
+.heading {
+  @apply text-2xl md:text-3xl font-semibold text-gray-900 tracking-tight;
+}
+
+.subheading {
+  @apply text-sm text-gray-500;
+}
+
+/* Alpine.js cloak to avoid flash */
+[x-cloak] { display: none !important; }
